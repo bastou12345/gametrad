@@ -1,6 +1,6 @@
 {
- "version": "RC30",
- "file": "GameTrad_RC30.exe",
- "sha256": "a1234e6590cabd9652f0ca1b58052e189062c8fd87f7a5187d94951f435b9ed4",
- "notes": "Exécutable unique avec mise à jour automatique"
+ "version": "RC31",
+ "file": "GameTrad_RC31.exe",
+ "sha256": "09aa3de7c0487b282a3ea5f8175bb708ee6b80c83de2088ed8b1a3d31388443f",
+ "notes": "Bouton « Carte de capture » : détecte l'Elgato, mesure le son, règle le mode audio."
 }
