@@ -1,6 +1,6 @@
 {
- "version": "RC28",
- "file": "GameTrad_RC28.exe",
- "sha256": "9cd472829481489ccd63ec28a6b782e21286e31f93c6e8ab684889fc50ab0f1c",
- "notes": "Pauses naturelles, studio de voix"
+ "version": "RC29",
+ "file": "GameTrad_RC29.exe",
+ "sha256": "ed7838ef7a203207c5817aa73162cf8e208dd89ed13a3283eccaed3756b702d0",
+ "notes": "Mode Audio (jeux sans sous-titres FR), pauses naturelles, studio de voix"
 }
