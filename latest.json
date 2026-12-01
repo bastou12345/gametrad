@@ -1,6 +1,6 @@
 {
- "version": "RC29",
- "file": "GameTrad_RC29.exe",
- "sha256": "ed7838ef7a203207c5817aa73162cf8e208dd89ed13a3283eccaed3756b702d0",
- "notes": "Mode Audio (jeux sans sous-titres FR), pauses naturelles, studio de voix"
+ "version": "RC30",
+ "file": "GameTrad_RC30.exe",
+ "sha256": "a1234e6590cabd9652f0ca1b58052e189062c8fd87f7a5187d94951f435b9ed4",
+ "notes": "Exécutable unique avec mise à jour automatique"
 }
