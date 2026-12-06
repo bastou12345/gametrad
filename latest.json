@@ -1,6 +1,6 @@
 {
- "version": "RC36",
- "file": "GameTrad_RC36.exe",
- "sha256": "1b38ff03c0512d16a789a5d136848bff9d94b24a6052729070f28ded92d02d19",
- "notes": "Timbre d'origine : après ~6 s de dialogue, chaque personnage parle français avec le timbre de sa voix anglaise d'origine (clonage translingue), avec le ton de chaque réplique (RC35)."
+ "version": "RC37",
+ "file": "GameTrad_RC37.exe",
+ "sha256": "0b3cef71ee1776cdebfa3f15481eeb4c909e572bcb070526c14e6b35b109389b",
+ "notes": "Timbre d'origine dès 2,5 s de dialogue (au lieu de 6 s), puis voix affinée automatiquement une fois 8 s récoltées."
 }
