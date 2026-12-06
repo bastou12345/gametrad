@@ -1,6 +1,6 @@
 {
- "version": "RC34",
- "file": "GameTrad_RC34.exe",
- "sha256": "a6faf067b56f4f43d7f8d2bc71550660bc7f2d289fcc6ef75c750354a8578257",
- "notes": "Voix plus naturelles : français natif sans accent étranger, références de voix refaites (plus d'étapes, phrase vivante) ; jusqu'à 5 voix inconnues par genre choisies selon la hauteur de voix ; génération plus allégée à tort ; le test du boîtier ne change plus le casque."
+ "version": "RC35",
+ "file": "GameTrad_RC35.exe",
+ "sha256": "76a40d4c3e62ba45590516ed65face0e526e1e5149c6290369552910fbf7b6cb",
+ "notes": "Jeu d'acteur : chaque réplique française reprend le ton de l'original (cri, colère, chuchotement, question, débit) grâce au clonage contrôlable de VoxCPM2 ; réglage « Style de voix » = auto / aucun / consigne libre."
 }
