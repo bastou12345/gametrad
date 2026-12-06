@@ -1,6 +1,6 @@
 {
- "version": "RC32",
- "file": "GameTrad_RC32.exe",
- "sha256": "ab6ac4d3147409cf96d8c8548b3d485d5e026d6171156727ee3f0cf24b15b0c6",
- "notes": "Nouvelle interface grand public (fenêtre web sombre) ; l'ancienne reste disponible en secours."
+ "version": "RC33",
+ "file": "GameTrad_RC33.exe",
+ "sha256": "30e46ed3b6da586e99b20b02d93da08f5ce84004de2b5330c6f251040bc26cd2",
+ "notes": "Voix FR chargée avant la reconnaissance vocale et préchauffée (plus de 20 s d'attente sur la première réplique) ; seuil mémoire carte graphique 6 → 4 Gio ; « What's going on there? » corrigé."
 }
