@@ -1,6 +1,6 @@
 {
- "version": "RC35",
- "file": "GameTrad_RC35.exe",
- "sha256": "76a40d4c3e62ba45590516ed65face0e526e1e5149c6290369552910fbf7b6cb",
- "notes": "Jeu d'acteur : chaque réplique française reprend le ton de l'original (cri, colère, chuchotement, question, débit) grâce au clonage contrôlable de VoxCPM2 ; réglage « Style de voix » = auto / aucun / consigne libre."
+ "version": "RC36",
+ "file": "GameTrad_RC36.exe",
+ "sha256": "1b38ff03c0512d16a789a5d136848bff9d94b24a6052729070f28ded92d02d19",
+ "notes": "Timbre d'origine : après ~6 s de dialogue, chaque personnage parle français avec le timbre de sa voix anglaise d'origine (clonage translingue), avec le ton de chaque réplique (RC35)."
 }
