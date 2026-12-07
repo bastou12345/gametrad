@@ -1,6 +1,6 @@
 {
- "version": "RC37",
- "file": "GameTrad_RC37.exe",
- "sha256": "0b3cef71ee1776cdebfa3f15481eeb4c909e572bcb070526c14e6b35b109389b",
- "notes": "Timbre d'origine dès 2,5 s de dialogue (au lieu de 6 s), puis voix affinée automatiquement une fois 8 s récoltées."
+ "version": "RC33",
+ "file": "GameTrad_RC33.exe",
+ "sha256": "c8199d8c3eeeb3e6127a9f495aba03254281c4b9eea29954e0f8a235b97fdf63",
+ "notes": "Mode audio : voix stable par personnage (reconnu au timbre, mémorisé), ton de l'original repris, fond sonore mieux ignoré."
 }
